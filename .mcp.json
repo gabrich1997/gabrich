@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "claude-code-explorer": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/root/claude-code/mcp-server/dist/index.js"
+      ]
+    }
+  }
+}
